@@ -1,0 +1,44 @@
+@import url(reset.css);
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root{
+    --cor-1: #A0E1E0;
+    --cor-2: #113332;
+    --cor-3: #396160;
+    --cor-4: #87A1A0;
+}
+
+body{
+    font-family:"Playfair Display", serif;
+    font-weight: 500;
+    background-color: var(--cor-2);
+    color: var(--cor-4);
+}
+
+.titulo{
+    text-align: center;
+    font-size: 8em;
+}
+
+.div_total{
+    text-align: center;
+    margin-top: 20vw;
+}
+
+.botao{
+    background-color: var(--cor-3);
+    border-color: var(--cor-1);
+    border: solid var(--cor-1) 3px;
+    border-radius: 30px;
+    margin-left: 0.5em;
+}
+
+.botao_texto{
+    font-size: 5em;
+    padding: 0.5em 1em;
+    color: var(--cor-4);
+}
+
+.div2{
+    margin-top: 1em;
+}
